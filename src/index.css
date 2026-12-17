@@ -1,0 +1,42 @@
+:root {
+  --bg: #0c0e12;
+  --panel: #151922;
+  --panel-border: #262c3a;
+  --gun-stage: #1b202b;
+  --text: #9aa3b2;
+  --text-strong: #f3f5f8;
+  --accent: #eab308;
+  --green: #84cc16;
+  --orange: #f97316;
+  --red: #ef4444;
+  --mono: ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace;
+  --sans: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+
+  font-family: var(--sans);
+  color-scheme: dark;
+  color: var(--text);
+  background-color: var(--bg);
+  -webkit-font-smoothing: antialiased;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100dvh;
+  background:
+    radial-gradient(circle at 50% 45%, #1c2230 0%, #0c0e12 70%);
+}
+
+#root {
+  min-height: 100dvh;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
